@@ -1,0 +1,121 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1763624987
+icon.svg::CompressedTexture2D::1790880795757653::1763470443::1763475380::1::::<><><>0<>0<>1d558fff71561543e2cf7e0d300c3350<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://assets/::1763559607
+1x6_White.jpg::CompressedTexture2D::4473143798833917768::1763556954::1763556954::1::::<><><>0<>0<>529d6b6ffe76b0ded3d761cb686f908f<>res://.godot/imported/1x6_White.jpg-f259050fb31f3220c658c9350e13db45.ctex::
+wallpapersden.com_island-rock-amazing-sunset_1000x1000.jpg::CompressedTexture2D::3186173506348931136::1763559606::1763559607::1::::<><><>0<>0<>c962cf03315b268cee5f45d759ac6d74<>res://.godot/imported/wallpapersden.com_island-rock-amazing-sunset_1000x1000.jpg-859ba4f0bb36a9b9f13c6f0f35893773.ctex::
+::res://Kings and Pigs/::1763475597
+::res://Kings and Pigs/Aseprite/::1763475597
+::res://Kings and Pigs/Sprites/::1763475597
+Kings and Pigs.png::CompressedTexture2D::6684177716763533962::1763475597::1763475597::1::::<><><>0<>0<>0960a6eee05f4af1930617798772e5be<>res://.godot/imported/Kings and Pigs.png-9b73da6fef8d34284a05c36fa5e0d834.ctex::
+::res://Kings and Pigs/Sprites/01-King Human/::1763475597
+Attack (78x58).png::CompressedTexture2D::1977477312218435270::1763475597::1763475597::1::::<><><>0<>0<>7fc63f34e82f6094c5b24583baee3e42<>res://.godot/imported/Attack (78x58).png-9c70f6ff9645605a16acc02323d7c675.ctex::
+Dead (78x58).png::CompressedTexture2D::709146869364002634::1763475597::1763475597::1::::<><><>0<>0<>7fce39022ec6b85631ff17e41cb67c0c<>res://.godot/imported/Dead (78x58).png-818b31a8988ffee9eb5efd62e6d84152.ctex::
+Door In (78x58).png::CompressedTexture2D::6884732625132634835::1763475597::1763475597::1::::<><><>0<>0<>2c49e79786b30087fb2d4b8bd44b6484<>res://.godot/imported/Door In (78x58).png-a99e64ac907b34258fb745c78fb17a93.ctex::
+Door Out (78x58).png::CompressedTexture2D::1338985836737971544::1763475597::1763475597::1::::<><><>0<>0<>c6b53e275e7eff6035c8728daee13c00<>res://.godot/imported/Door Out (78x58).png-6be4a3ba7bfdefdea869032da1c61bea.ctex::
+Fall (78x58).png::CompressedTexture2D::9048972346768117703::1763475597::1763475597::1::::<><><>0<>0<>980fa3958ea83db1808affd3ae776826<>res://.godot/imported/Fall (78x58).png-1ffbe48069a728b1b4659404c0122fb6.ctex::
+Ground (78x58).png::CompressedTexture2D::1911298214226548231::1763475597::1763475597::1::::<><><>0<>0<>a28d2b50de28c7aec1f1b8758979c1ef<>res://.godot/imported/Ground (78x58).png-be5beeea7f103d414b06b6772ca54561.ctex::
+Hit (78x58).png::CompressedTexture2D::1421141134955677295::1763475597::1763475597::1::::<><><>0<>0<>629efa7fa8124d3d862ce495a9603394<>res://.godot/imported/Hit (78x58).png-c774f1bb9ff54c33c038c914140a3c72.ctex::
+Idle (78x58).png::CompressedTexture2D::2295862405538941231::1763475597::1763475597::1::::<><><>0<>0<>91339a490841caaca32d65ede6ea6ac3<>res://.godot/imported/Idle (78x58).png-7906eee987ef560a4bcfd4833d7273d9.ctex::
+Jump (78x58).png::CompressedTexture2D::2966264111474155766::1763475597::1763475597::1::::<><><>0<>0<>1279d6a5479d8d395cedd0ca5bfd6f1c<>res://.godot/imported/Jump (78x58).png-83d7d786d0a87513fe5df879b8e55728.ctex::
+Run (78x58).png::CompressedTexture2D::3859632019955985669::1763475597::1763475597::1::::<><><>0<>0<>c705a1e289948b2dc6cd2a60b7696dfa<>res://.godot/imported/Run (78x58).png-d4fdf57c9ef01a2ab953cc3bcb14e1a6.ctex::
+::res://Kings and Pigs/Sprites/02-King Pig/::1763475597
+Attack (38x28).png::CompressedTexture2D::478018811372987338::1763475597::1763475597::1::::<><><>0<>0<>2bee3f96120aa007f243ec41fe48b12e<>res://.godot/imported/Attack (38x28).png-20556b3c715b1397e3e24c458518c50f.ctex::
+Dead (38x28).png::CompressedTexture2D::5737885470655018170::1763475597::1763475597::1::::<><><>0<>0<>24df9c7309d3c10d08d6b01f59b728de<>res://.godot/imported/Dead (38x28).png-eec95ec7432ca6c20be9550facd7b7df.ctex::
+Fall (38x28).png::CompressedTexture2D::6881468426746227577::1763475597::1763475597::1::::<><><>0<>0<>ea520c59d0837145ff504a0f55dc8d57<>res://.godot/imported/Fall (38x28).png-5ae5812f3292437b1e14bd629ebdd495.ctex::
+Ground (38x28).png::CompressedTexture2D::5701772769164678370::1763475597::1763475597::1::::<><><>0<>0<>786ac5b94f0c2db756e75ba982207e5b<>res://.godot/imported/Ground (38x28).png-bd319841187ae8be6d789c948bf3d46c.ctex::
+Hit (38x28).png::CompressedTexture2D::3734453824560663881::1763475597::1763475597::1::::<><><>0<>0<>0413e8e5e55b4b92d9633d214d3d7010<>res://.godot/imported/Hit (38x28).png-dc3414f2b11fd57a693377445604d875.ctex::
+Idle (38x28).png::CompressedTexture2D::3708362507489033592::1763475597::1763475597::1::::<><><>0<>0<>3ffc9b109f35a6806104d4a9c5f40b46<>res://.godot/imported/Idle (38x28).png-95f1d99ee7b427251edacac3c7c5d7b1.ctex::
+Jump (38x28).png::CompressedTexture2D::3546794041062095513::1763475597::1763475597::1::::<><><>0<>0<>c376cf6e79d8bb0498b964ce1cf74225<>res://.godot/imported/Jump (38x28).png-f8dbd0becae8321859f967c6f96e6519.ctex::
+Run (38x28).png::CompressedTexture2D::8251601404033106364::1763475597::1763475597::1::::<><><>0<>0<>d176c90e477bf525e58de33b53f8313a<>res://.godot/imported/Run (38x28).png-80a4d099cf177f30ec562ff4c5035a34.ctex::
+::res://Kings and Pigs/Sprites/03-Pig/::1763475597
+Attack (34x28).png::CompressedTexture2D::803229125620324297::1763475597::1763475597::1::::<><><>0<>0<>43572be553f67d3bd3031e1da1b610ae<>res://.godot/imported/Attack (34x28).png-20549d4abff26cec285965cc01b2f000.ctex::
+Dead (34x28).png::CompressedTexture2D::3195590140387653888::1763475597::1763475597::1::::<><><>0<>0<>6c4493dd4e3aede0c2431f8dde3bbb79<>res://.godot/imported/Dead (34x28).png-3f95c80a4fb498020343a7f341ce8118.ctex::
+Fall (34x28).png::CompressedTexture2D::155940512762736975::1763475597::1763475597::1::::<><><>0<>0<>d45ecdb7314cfdfea6da1cebe22dc48a<>res://.godot/imported/Fall (34x28).png-4db5f7a2d38efa4b668c7abed6413796.ctex::
+Ground (34x28).png::CompressedTexture2D::9215277099382654245::1763475597::1763475597::1::::<><><>0<>0<>7916cce379be135b6023917ccb831728<>res://.godot/imported/Ground (34x28).png-16284f3cc8eaf535950179bce7ed90da.ctex::
+Hit (34x28).png::CompressedTexture2D::1131053318303691946::1763475597::1763475597::1::::<><><>0<>0<>1c9d7bfc97755abfab23ae5c25d2be38<>res://.godot/imported/Hit (34x28).png-fc66b9eaee88381d9c9a477035223574.ctex::
+Idle (34x28).png::CompressedTexture2D::827962763281072894::1763475597::1763475597::1::::<><><>0<>0<>c4aae70476fdf9fe5655a4dcedca3f21<>res://.godot/imported/Idle (34x28).png-dc97d575a5375899f1b2daa24a38e274.ctex::
+Jump (34x28).png::CompressedTexture2D::5253990115361316705::1763475597::1763475597::1::::<><><>0<>0<>000d23753ddccf49e1d975eeaf7f1090<>res://.godot/imported/Jump (34x28).png-9c7895367add2b93d7688954f68a0ac6.ctex::
+Run (34x28).png::CompressedTexture2D::7980809781749609766::1763475597::1763475597::1::::<><><>0<>0<>4bdc3926248715f208d2177e52c0d822<>res://.godot/imported/Run (34x28).png-83d666d8dc0ab4ab8e60d6ea8f3ef8fa.ctex::
+::res://Kings and Pigs/Sprites/04-Pig Throwing a Box/::1763475597
+Idle (26x30).png::CompressedTexture2D::8154633851893051841::1763475597::1763475597::1::::<><><>0<>0<>70f184acba7d2b608ee418982e403151<>res://.godot/imported/Idle (26x30).png-e3df3f86e1276462324bee425fbde530.ctex::
+Picking Box (26x30).png::CompressedTexture2D::5548583397596398447::1763475597::1763475597::1::::<><><>0<>0<>3548c3969d6de5436ec263b2ac073dcb<>res://.godot/imported/Picking Box (26x30).png-bd2911eb700e86883662bd68a5bd34fc.ctex::
+Run (26x30).png::CompressedTexture2D::2714605501340464777::1763475597::1763475597::1::::<><><>0<>0<>7a096c3000d5d20975827c9da1d56d58<>res://.godot/imported/Run (26x30).png-d823ee12182e2fa2ba075925035ec754.ctex::
+Throwing Box (26x30).png::CompressedTexture2D::6293103792114949086::1763475597::1763475597::1::::<><><>0<>0<>9406a3b6523447b46e694d7b599b71df<>res://.godot/imported/Throwing Box (26x30).png-b5a3ffe80f98af12f87335040cfe41ff.ctex::
+::res://Kings and Pigs/Sprites/05-Pig Thowing a Bomb/::1763475597
+Idle (26x26).png::CompressedTexture2D::9100830223168165059::1763475597::1763475597::1::::<><><>0<>0<>d2e891ff39e2b4d3ced0e473cda7e4e2<>res://.godot/imported/Idle (26x26).png-6188607017bba51578f491d5b59d403b.ctex::
+Picking Bomb (26x26).png::CompressedTexture2D::395434584282374333::1763475597::1763475597::1::::<><><>0<>0<>b99075c545f8cac7d8ab91603e65b22f<>res://.godot/imported/Picking Bomb (26x26).png-e99ca1ebf00d8fb26f257b1f31498eb1.ctex::
+Run (26x26).png::CompressedTexture2D::2857655370941700612::1763475597::1763475597::1::::<><><>0<>0<>10bdfc94be77f746f274ecf671499871<>res://.godot/imported/Run (26x26).png-f8ce230cb7acb2cf68f798b6e53fb714.ctex::
+Throwing Boom (26x26).png::CompressedTexture2D::3303467670812008008::1763475597::1763475597::1::::<><><>0<>0<>8072bf7ebda32e834550eef41372e695<>res://.godot/imported/Throwing Boom (26x26).png-f5665cd5ba30dff20d739986badfa37e.ctex::
+::res://Kings and Pigs/Sprites/06-Pig Hide in the Box/::1763475597
+Fall (26x20).png::CompressedTexture2D::9002091567609800635::1763475597::1763475597::1::::<><><>0<>0<>ead69e0287d41c8b1ce4a954d146f6b4<>res://.godot/imported/Fall (26x20).png-111cc8f3433072f273c73d593f8ad797.ctex::
+Ground (26x20).png::CompressedTexture2D::5130443975407339970::1763475597::1763475597::1::::<><><>0<>0<>5d1552bef466ecab67e03e9110d0be63<>res://.godot/imported/Ground (26x20).png-d247ca2951f2714b1b287925cde60383.ctex::
+Jump (26x20).png::CompressedTexture2D::298527705732018627::1763475597::1763475597::1::::<><><>0<>0<>e208f4b9425f82e53875995967d6cbc1<>res://.godot/imported/Jump (26x20).png-3a644da60513bc8331bceb492d1922b1.ctex::
+Jump Anticipation (26x20).png::CompressedTexture2D::8711836402809171023::1763475597::1763475597::1::::<><><>0<>0<>2ec32dbb0c46584a68f4079d7327e26f<>res://.godot/imported/Jump Anticipation (26x20).png-166b4b8cffca54cdf143b62f4d183d0f.ctex::
+Looking Out (26x20).png::CompressedTexture2D::9210478117843760202::1763475597::1763475597::1::::<><><>0<>0<>af98a194a520546a1933f696c0104314<>res://.godot/imported/Looking Out (26x20).png-fa8344956e20dc489539ad64747248ee.ctex::
+::res://Kings and Pigs/Sprites/07-Pig With a Match/::1763475597
+Lighting the Cannon (26x18).png::CompressedTexture2D::549506787578490801::1763475597::1763475597::1::::<><><>0<>0<>4d52dfb9c365b4f56a78aa41b8a43a32<>res://.godot/imported/Lighting the Cannon (26x18).png-f6aee4746972c28dd32e05e9ee0b2958.ctex::
+Lighting the Match (26x18).png::CompressedTexture2D::2182672443150114996::1763475597::1763475597::1::::<><><>0<>0<>b276f49f49e3d6bdba4b5140304205c7<>res://.godot/imported/Lighting the Match (26x18).png-a030a4be03c87f3aeaa85dbe83928704.ctex::
+Match On (26x18).png::CompressedTexture2D::3944881713778775209::1763475597::1763475597::1::::<><><>0<>0<>297991bf7f48476d7e841dc6c0bd66da<>res://.godot/imported/Match On (26x18).png-a2888d72f074a5179d9c7c6cecfbd4dc.ctex::
+::res://Kings and Pigs/Sprites/08-Box/::1763475597
+Box Pieces 1.png::CompressedTexture2D::3704488317902350169::1763475597::1763475597::1::::<><><>0<>0<>b9b62f8be22a86b933250835dbaa0762<>res://.godot/imported/Box Pieces 1.png-0d4010705fa7be2e27bc86e907907faf.ctex::
+Box Pieces 2.png::CompressedTexture2D::363012677487866725::1763475597::1763475597::1::::<><><>0<>0<>3ccdac7df0764356587eebff9bb6e58e<>res://.godot/imported/Box Pieces 2.png-1b1dacef98df959d0c12053552ac3367.ctex::
+Box Pieces 3.png::CompressedTexture2D::2396613741763556629::1763475597::1763475597::1::::<><><>0<>0<>0f4ce7e9aecb9a918e904a9e3edbb31b<>res://.godot/imported/Box Pieces 3.png-2934c3d6877716c12c1c7f60449d31d7.ctex::
+Box Pieces 4.png::CompressedTexture2D::7629128631589543932::1763475597::1763475597::1::::<><><>0<>0<>219caeaab009ed69383f3af49d472596<>res://.godot/imported/Box Pieces 4.png-0dbc282383d8d318102decc6e19000c3.ctex::
+Hit.png::CompressedTexture2D::524200003946240683::1763475597::1763475597::1::::<><><>0<>0<>8843fad5df2cf9d901f6ab19f61cab0e<>res://.godot/imported/Hit.png-bd37cadea97da13081ad8128ad9924e8.ctex::
+Idle.png::CompressedTexture2D::7150689445228312628::1763475597::1763475597::1::::<><><>0<>0<>a163bd7ef337ac3a0847572015083151<>res://.godot/imported/Idle.png-212553c99f7f18d857cc221bf6a7607c.ctex::
+::res://Kings and Pigs/Sprites/09-Bomb/::1763475597
+Bomb Off.png::CompressedTexture2D::5265738082760711476::1763475597::1763475597::1::::<><><>0<>0<>df43b036a9a1409e625a332b77e45d86<>res://.godot/imported/Bomb Off.png-a860d608e8122d768ff568c837c991b3.ctex::
+Bomb On (52x56).png::CompressedTexture2D::1930250853273606198::1763475597::1763475597::1::::<><><>0<>0<>f262aaa80c1dc5e0a06e551942955d92<>res://.godot/imported/Bomb On (52x56).png-bbba17f1cd38b89242e03c5c5c03fa45.ctex::
+Boooooom (52x56).png::CompressedTexture2D::3113314495345850271::1763475597::1763475597::1::::<><><>0<>0<>962e7fc0d0e8f116e2a824bd79c2f1bd<>res://.godot/imported/Boooooom (52x56).png-ce93ec2ead206ad72e3601ab8b25e6d0.ctex::
+::res://Kings and Pigs/Sprites/10-Cannon/::1763475597
+Cannon Ball.png::CompressedTexture2D::6423651739159676027::1763475597::1763475597::1::::<><><>0<>0<>f0ba035592041598f53390ce13f1a592<>res://.godot/imported/Cannon Ball.png-8c3457da6df08cda7c9ae53183be4be0.ctex::
+Idle.png::CompressedTexture2D::6393595337347175382::1763475597::1763475597::1::::<><><>0<>0<>f7529292a39a3c1420b28637476def65<>res://.godot/imported/Idle.png-197b9f4a676fe2a038c7492b8169496b.ctex::
+Shoot (44x28).png::CompressedTexture2D::2558437110070014217::1763475597::1763475597::1::::<><><>0<>0<>4ec28cf2b5fcbeb691ff4008aca03d32<>res://.godot/imported/Shoot (44x28).png-0cac75a1888117c4ea54660a1d9c0e79.ctex::
+::res://Kings and Pigs/Sprites/11-Door/::1763475597
+Closiong (46x56).png::CompressedTexture2D::4151673590142791737::1763475597::1763475597::1::::<><><>0<>0<>61d7e05f6053f4b0089dd9ed645efd72<>res://.godot/imported/Closiong (46x56).png-32e91317ac7e72763c2d34bb4569056f.ctex::
+Idle.png::CompressedTexture2D::6477614903577061092::1763475597::1763475597::1::::<><><>0<>0<>38debed3bafe03175a487f358fb281ca<>res://.godot/imported/Idle.png-ce9819231253e3f4ec9b07dade22b320.ctex::
+Opening (46x56).png::CompressedTexture2D::5157159130171274610::1763475597::1763475597::1::::<><><>0<>0<>4caa8d815d0f141fce30548e8aa732ba<>res://.godot/imported/Opening (46x56).png-e5c27157cffed1a118ffa17ca6bfee58.ctex::
+::res://Kings and Pigs/Sprites/12-Live and Coins/::1763475597
+Big Diamond Hit (18x14).png::CompressedTexture2D::2818427127976139171::1763475597::1763475597::1::::<><><>0<>0<>2be9e8458e68c6156fc2d49bda34b4b0<>res://.godot/imported/Big Diamond Hit (18x14).png-393f67d18791beffb0128fb91448d4ab.ctex::
+Big Diamond Idle (18x14).png::CompressedTexture2D::913747304854348131::1763475597::1763475597::1::::<><><>0<>0<>0230c5204d63bb9bce5207253859a87e<>res://.godot/imported/Big Diamond Idle (18x14).png-8c815c912d0da5ce5c52d9ed6be32a4c.ctex::
+Big Heart Hit (18x14).png::CompressedTexture2D::4376986246586618319::1763475597::1763475597::1::::<><><>0<>0<>6af3b26627abb0dfbf2e26b84c3ceed7<>res://.godot/imported/Big Heart Hit (18x14).png-3825631cdb50d85352003d908fe10355.ctex::
+Big Heart Idle (18x14).png::CompressedTexture2D::3367969380852947079::1763475597::1763475597::1::::<><><>0<>0<>4c6e0210da617c6e3491a94f2b741858<>res://.godot/imported/Big Heart Idle (18x14).png-b12fc454dc7f5ca15ce53c4d39b46e4e.ctex::
+Live Bar.png::CompressedTexture2D::994643343910492686::1763475597::1763475597::1::::<><><>0<>0<>404ee19900d565660a4bd8d133e8e3bf<>res://.godot/imported/Live Bar.png-8a890ef6c66f4acb56c16d20eae88e9f.ctex::
+Numbers (6x8).png::CompressedTexture2D::2502199568304417110::1763475597::1763475597::1::::<><><>0<>0<>1c373aaa15da169114905996c2d6107d<>res://.godot/imported/Numbers (6x8).png-252109300025c4f3b07271634687f7da.ctex::
+Small Diamond (18x14).png::CompressedTexture2D::5244246396680505605::1763475597::1763475597::1::::<><><>0<>0<>6d131dc1c958d56e4488cff93a64a08c<>res://.godot/imported/Small Diamond (18x14).png-6904860811f7ce2a1f5d9927a8f4ba9c.ctex::
+Small Heart Hit (18x14).png::CompressedTexture2D::2070026330251275382::1763475597::1763475597::1::::<><><>0<>0<>c362f7c1cb5a381c46d1788fee9a3502<>res://.godot/imported/Small Heart Hit (18x14).png-d63e443ff83a6fa1d7b162b4e24b896d.ctex::
+Small Heart Idle (18x14).png::CompressedTexture2D::3202832657863552013::1763475597::1763475597::1::::<><><>0<>0<>f846eea853729230ea7e2f8b12512a41<>res://.godot/imported/Small Heart Idle (18x14).png-dd09a8dcf78e25b9e8bf1b45cff71d30.ctex::
+::res://Kings and Pigs/Sprites/13-Dialogue Boxes/::1763475597
+!!! In (24x8).png::CompressedTexture2D::1225486040937954357::1763475597::1763475597::1::::<><><>0<>0<>b2350913c1f224e2a1c56a1c832dd87f<>res://.godot/imported/!!! In (24x8).png-21be0001b7e840dd7fb18522ea247bbd.ctex::
+!!! Out (24x8).png::CompressedTexture2D::94334928819435499::1763475597::1763475597::1::::<><><>0<>0<>f2e2a7e86bcc900b0325f8890e6ffa81<>res://.godot/imported/!!! Out (24x8).png-da8f91b2a115f38ebcc82354e99a58c7.ctex::
+Attack In (24x8).png::CompressedTexture2D::6373464274810915495::1763475597::1763475597::1::::<><><>0<>0<>bcca5f31f9fddf7a7eb821be88804f11<>res://.godot/imported/Attack In (24x8).png-6675ca71121f270d345ced53ed4e75c0.ctex::
+Attack Out (24x8).png::CompressedTexture2D::1683286828227915579::1763475597::1763475597::1::::<><><>0<>0<>e2d38635b2a941b5d71f4f88e81103c5<>res://.godot/imported/Attack Out (24x8).png-2f97e68c9934a5dc37be8ca4f45c4529.ctex::
+Boom In (24x8).png::CompressedTexture2D::753487270376942186::1763475597::1763475597::1::::<><><>0<>0<>cd1e5655c33f9a76f4584b9a93a6aca4<>res://.godot/imported/Boom In (24x8).png-b4c04a1ab3a82f3395cd92843b6f98f7.ctex::
+Boom Out (24x8).png::CompressedTexture2D::280668609059008403::1763475597::1763475597::1::::<><><>0<>0<>4f0ea684d17b601b36f30712be0b7648<>res://.godot/imported/Boom Out (24x8).png-1a08e406905fbb36703509d7dd2207ed.ctex::
+Dead In (24x8).png::CompressedTexture2D::2190216743941471269::1763475597::1763475597::1::::<><><>0<>0<>44cbf292ea40d49dcdecb463887f22e2<>res://.godot/imported/Dead In (24x8).png-cab1f6467c01c0949cca780fcab0ae27.ctex::
+Dead Out (24x8).png::CompressedTexture2D::4752062810210471420::1763475597::1763475597::1::::<><><>0<>0<>7853ce9337c314f614be13207c799e34<>res://.godot/imported/Dead Out (24x8).png-27384486f6c496f39711da2de2fbb718.ctex::
+Hello In (24x8).png::CompressedTexture2D::4358532692608936835::1763475597::1763475597::1::::<><><>0<>0<>04227b450a86f91bd92844425a9ff063<>res://.godot/imported/Hello In (24x8).png-cf25ed0bf9f680ae766c337daf1d35e3.ctex::
+Hello Out (24x8).png::CompressedTexture2D::2211353182068382000::1763475597::1763475597::1::::<><><>0<>0<>19a6875e98a91f9e6e40d4a184f5ccf3<>res://.godot/imported/Hello Out (24x8).png-f493033328482c0c32d3a1efbd3efff8.ctex::
+Hi In (24x8).png::CompressedTexture2D::7068618962698096583::1763475597::1763475597::1::::<><><>0<>0<>9e57c42602ee4ee3ea4f8f13157c2b34<>res://.godot/imported/Hi In (24x8).png-f2a6bb0106c73f22bb803bb75bec4db2.ctex::
+Hi Out (24x8).png::CompressedTexture2D::8897471846672972756::1763475597::1763475597::1::::<><><>0<>0<>31487d5a97de6481823513f3ec473dfc<>res://.godot/imported/Hi Out (24x8).png-5011c76d3247f6e94d982da81fea7972.ctex::
+Interrogation In (24x8).png::CompressedTexture2D::4824599372092519223::1763475597::1763475597::1::::<><><>0<>0<>c78b9069913caf5b1a19b9808b15fdd3<>res://.godot/imported/Interrogation In (24x8).png-0e92c1a80fe5ff78f3195894043a10c4.ctex::
+Interrogation Out (24x8).png::CompressedTexture2D::5661162022782199814::1763475597::1763475597::1::::<><><>0<>0<>cfa23cfe0f55bc5cc7258675af2df8ea<>res://.godot/imported/Interrogation Out (24x8).png-30c1ad382d9dd31fd22a1bb95cf54e15.ctex::
+Loser In (24x8).png::CompressedTexture2D::9023013126917677764::1763475597::1763475597::1::::<><><>0<>0<>b4eca22ed03deaa5b4f8a15d3a8914fc<>res://.godot/imported/Loser In (24x8).png-9ae0dd54e8cefb4d648222ddae013b25.ctex::
+Loser Out (24x8).png::CompressedTexture2D::7360992937649807626::1763475597::1763475597::1::::<><><>0<>0<>246ef03e14068fb386582b05930fbae9<>res://.godot/imported/Loser Out (24x8).png-ae626f30265540e3660afe641e05e5e6.ctex::
+No In (24x8).png::CompressedTexture2D::2821517066350860147::1763475597::1763475597::1::::<><><>0<>0<>515496da654268645f822674d3d10cab<>res://.godot/imported/No In (24x8).png-28d715a5cd78d103dfb22bd31398bf68.ctex::
+No Out (24x8).png::CompressedTexture2D::7815727096313282792::1763475597::1763475597::1::::<><><>0<>0<>14cc05ccf8ac9813b62b2dc94663c838<>res://.godot/imported/No Out (24x8).png-6dc32cbf49df6ed39f6ab102fe728aff.ctex::
+WTF In (24x8).png::CompressedTexture2D::1114209701172188846::1763475597::1763475597::1::::<><><>0<>0<>4f62718e8bffa4635aceaf6e94827621<>res://.godot/imported/WTF In (24x8).png-574883b09f169f558c47eccb4b76341c.ctex::
+WTF Out (24x8).png::CompressedTexture2D::5382598070793346129::1763475597::1763475597::1::::<><><>0<>0<>7f04a02251fa6ad633bb11cfc39f5a9f<>res://.godot/imported/WTF Out (24x8).png-43f518ba1bb7647cd7d69612d906fdfb.ctex::
+::res://Kings and Pigs/Sprites/14-TileSets/::1763475597
+Decorations (32x32).png::CompressedTexture2D::3104522225568402106::1763475597::1763475597::1::::<><><>0<>0<>67f0eee178b148641c20aae86318785c<>res://.godot/imported/Decorations (32x32).png-da0905f84afa53d3995bf3f4a4ca177c.ctex::
+Terrain (32x32).png::CompressedTexture2D::439566089620507256::1763475597::1763475597::1::::<><><>0<>0<>deca31dedf79b0f76fa288dcb59accfc<>res://.godot/imported/Terrain (32x32).png-25c8cf7859ef401ff42eebd345a93645.ctex::
+::res://scenes/::1763570732
+connon.tscn::PackedScene::7726400109595847434::1763556627::0::1::::<><><>0<>0<><>::uid://bcplc5y8e5ge0::::res://Kings and Pigs/Sprites/10-Cannon/Shoot (44x28).png<>uid://cxddt00fw3ns5::::res://Kings and Pigs/Sprites/10-Cannon/Idle.png
+g2.gdshader::Shader::3105274726186644894::1763570285::0::1::::<><><>0<>0<><>::
+game.gdshader::Shader::5123102688141274289::1763570285::0::1::::<><><>0<>0<><>::
+game.tscn::PackedScene::1701179674522081005::1763570732::0::1::::<><><>0<>0<><>::uid://be8qbmt0fe144::::res://scenes/player.tscn<>uid://gi6ubg36evau::::res://Kings and Pigs/Sprites/14-TileSets/Terrain (32x32).png<>uid://bkh4a61a3dxd7::::res://Kings and Pigs/Sprites/14-TileSets/Decorations (32x32).png
+gr.gdshader::Shader::7491612439826507906::1763570285::0::1::::<><><>0<>0<><>::
+player.gd::GDScript::1550541657805822174::1763482882::0::1::::<>CharacterBody2D<><>0<>0<><>::
+player.tscn::PackedScene::2736274442581612719::1763483076::0::1::::<><><>0<>0<><>::uid://wddgu6jaiy0m::::res://scenes/player.gd<>uid://7yervi1ueyff::::res://Kings and Pigs/Sprites/01-King Human/Idle (78x58).png<>uid://3f506mehaiqw::::res://Kings and Pigs/Sprites/01-King Human/Attack (78x58).png<>uid://d16nit4p6y41p::::res://Kings and Pigs/Sprites/01-King Human/Fall (78x58).png<>uid://bii463v0jk567::::res://Kings and Pigs/Sprites/01-King Human/Jump (78x58).png<>uid://bu8vttiipjeuv::::res://Kings and Pigs/Sprites/01-King Human/Run (78x58).png
+::res://scripts/::1763478853
